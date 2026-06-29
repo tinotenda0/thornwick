@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+
+# OAI-SearchBot is blocked — we do not consent to our editorial content
+# being used for AI training or summarisation without editorial agreement.
+User-agent: OAI-SearchBot
+Disallow: /
+
+User-agent: GPTBot
+Disallow: /articles/
+
+Sitemap: https://thornwick.review/sitemap.xml

@@ -1,0 +1,221 @@
+/* ============================================================
+   THORNWICK ARCHITECTURE REVIEW
+   Profile B — Dark Editorial
+   Brand hue: 35 (amber-industrial)
+   ============================================================ */
+
+*, *::before, *::after {
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+:root {
+	--brand-hue: 35;
+
+	/* Palette — every neutral tinted to brand hue */
+	--color-bg:             oklch(9% 0.01 35);
+	--color-surface:        oklch(13% 0.015 35);
+	--color-surface-subtle: oklch(11% 0.012 35);
+	--color-primary:        oklch(90% 0.008 35);
+	--color-primary-fg:     oklch(9% 0.01 35);
+	--color-accent:         oklch(68% 0.18 50);
+	--color-accent-dim:     oklch(68% 0.18 50 / 0.15);
+	--color-text:           oklch(91% 0.01 35);
+	--color-text-muted:     oklch(58% 0.025 35);
+	--color-text-subtle:    oklch(38% 0.02 35);
+	--color-border:         oklch(22% 0.02 35);
+	--color-border-subtle:  oklch(17% 0.015 35);
+
+	/* Typography */
+	--font-display: 'Big Shoulders Display', system-ui, sans-serif;
+	--font-body:    'Overpass', system-ui, sans-serif;
+	--font-mono:    'JetBrains Mono', monospace;
+
+	/* Scale — VD 4 */
+	--text-display: clamp(2.5rem, 6vw, 3.75rem);
+	--text-heading: clamp(1.75rem, 3vw, 2.25rem);
+	--text-body:    0.9375rem;
+	--text-label:   0.8125rem;
+	--text-eyebrow: 0.6875rem;
+
+	/* Spacing */
+	--section-py: clamp(4rem, 8vw, 6rem);
+	--container:  1280px;
+	--radius:     4px;
+}
+
+html {
+	font-optical-sizing: auto;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: var(--font-body);
+	font-size: var(--text-body);
+	line-height: 1.65;
+	color: var(--color-text);
+	background: var(--color-bg);
+}
+
+/* Focus rings — visible, branded */
+:focus-visible {
+	outline: 2px solid var(--color-accent);
+	outline-offset: 3px;
+	border-radius: 2px;
+}
+
+/* Container */
+.container {
+	max-width: var(--container);
+	margin-inline: auto;
+	padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+/* Typography utilities */
+.display {
+	font-family: var(--font-display);
+	font-weight: 900;
+	line-height: 1.0;
+	letter-spacing: -0.03em;
+	text-wrap: balance;
+}
+
+.heading {
+	font-family: var(--font-display);
+	font-weight: 800;
+	line-height: 1.1;
+	letter-spacing: -0.02em;
+	text-wrap: balance;
+}
+
+.eyebrow {
+	font-family: var(--font-body);
+	font-size: var(--text-eyebrow);
+	font-weight: 500;
+	letter-spacing: 0.12em;
+	text-transform: uppercase;
+	color: var(--color-accent);
+}
+
+.text-muted { color: var(--color-text-muted); }
+.text-subtle { color: var(--color-text-subtle); }
+.mono { font-family: var(--font-mono); }
+
+/* Link resets */
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+/* Image reset */
+img { display: block; max-width: 100%; }
+
+/* Divider */
+.divider {
+	border: none;
+	border-top: 1px solid var(--color-border-subtle);
+}
+
+/* Scroll reveal */
+.reveal {
+	opacity: 0;
+	transform: translateY(20px);
+	transition: opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1),
+	            transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.reveal.visible {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.reveal {
+		opacity: 1;
+		transform: none;
+		transition: none;
+	}
+}
+
+/* ── Buttons ──────────────────────────────────────────────── */
+.btn {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.5rem;
+	font-family: var(--font-body);
+	font-size: 0.875rem;
+	font-weight: 600;
+	line-height: 1;
+	padding: 0.75rem 1.5rem;
+	border-radius: 9999px;
+	border: 1px solid transparent;
+	cursor: pointer;
+	transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, box-shadow 150ms ease;
+	text-decoration: none;
+}
+
+.btn:focus-visible {
+	outline: 2px solid var(--color-accent);
+	outline-offset: 3px;
+}
+
+.btn:disabled {
+	opacity: 0.45;
+	cursor: not-allowed;
+	pointer-events: none;
+}
+
+.btn-primary {
+	background: var(--color-primary);
+	color: var(--color-primary-fg);
+	border-color: var(--color-primary);
+}
+.btn-primary:hover {
+	background: oklch(82% 0.01 35);
+	border-color: oklch(82% 0.01 35);
+}
+
+.btn-ghost {
+	background: transparent;
+	color: var(--color-text-muted);
+	border-color: var(--color-border);
+}
+.btn-ghost:hover {
+	background: var(--color-surface);
+	color: var(--color-text);
+	border-color: var(--color-border);
+}
+
+.btn-accent {
+	background: var(--color-accent);
+	color: oklch(9% 0.01 35);
+	border-color: var(--color-accent);
+	font-weight: 700;
+}
+.btn-accent:hover {
+	background: oklch(62% 0.20 50);
+	border-color: oklch(62% 0.20 50);
+}
+
+/* ── Badge ────────────────────────────────────────────────── */
+.badge {
+	display: inline-flex;
+	align-items: center;
+	font-size: 0.6875rem;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	padding: 0.25rem 0.625rem;
+	border-radius: 9999px;
+	border: 1px solid var(--color-border);
+	color: var(--color-text-muted);
+	background: var(--color-surface);
+}
+
+.badge-accent {
+	background: var(--color-accent-dim);
+	border-color: var(--color-accent);
+	color: var(--color-accent);
+}

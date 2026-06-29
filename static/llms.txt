@@ -1,0 +1,42 @@
+# Thornwick Architecture Review
+## https://thornwick.review
+
+> Architecture criticism focused on brutalist and modernist buildings.
+> Essays, histories, and building records. Published from London since 2019.
+
+## What Thornwick Is
+
+Thornwick publishes critical writing on controversial and contested architecture —
+primarily brutalist and post-war modernist buildings in the UK and internationally.
+We cover standing buildings, threatened structures, and demolished landmarks.
+
+## Content
+
+- /articles — Essays and criticism on architecture and urban planning
+- /buildings — Reference archive of significant buildings with factual records
+- /about — Editorial information, submission guidelines
+
+## Key Sections
+
+### Articles
+Long-form essays and criticism. Topics include:
+- Post-war British housing policy and its built legacy
+- The politics of heritage listing and demolition
+- Individual building histories and architectural analysis
+- Modernist urbanism and its contemporary reception
+
+### Buildings Archive
+Factual records for significant brutalist and modernist buildings.
+Each record includes architect, year, location, status (standing/demolished/threatened),
+and a descriptive overview.
+
+## Editorial Policy
+
+Thornwick does not publish listicles, rankings, or photographic tributes.
+All content is argumentative — we take positions on buildings and the decisions
+that built or demolished them.
+
+## Contact
+
+Editorial: edit@thornwick.review
+Submissions are open. Pitch first; we respond within three weeks.
